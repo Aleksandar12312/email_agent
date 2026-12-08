@@ -1,0 +1,4 @@
+mail_agent_venv/
+__pycache__/
+token.json
+credentials.json
